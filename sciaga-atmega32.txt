@@ -1,0 +1,6 @@
+ATmega32: 8-bitowy procesor RISC, 131 instrukcji, 32 rejestry robocze (GPR). Pamięć programu i pamięć danych
+Flash 32 KB program, nieulotna, 16K x 16, instrukcje 16 lub 32 bity. SRAM 2 KB dane, ulotna. EEPROM 1 KB stała
+Zasoby: 2 liczniki 8-bit, 1 licznik 16-bit, RTC, 4 kanały PWM, przetwornik A-C 8 kanałów 10 bitów, komparator
+TWI dwuprzewodowy, USART, SPI, Watchdog, układ przerwań, 4 porty 8-bitowe równoległe A, B, C, D
+Mapa SRAM: rejestry R0-R31 $000-$01F (X R26-27, Y R28-29, Z R30-31), 64 rejestry we-wy $020-$05F
+We-wy przez IN i OUT adresy $00-$3F (PORTA, DDRA, PINA, SREG, SPL, SPH). Dane ogólne $060-$85F 2 KB
