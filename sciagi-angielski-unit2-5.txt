@@ -1,0 +1,13 @@
+U2 electricity=elektryczność, electron=elektron, conduct=przewodzić, ampere=amper, current=prąd, circuit=obwód
+charge=ładunek, volt=wolt, resistance=opór (rezystancja), ohm=om, watt=wat
+U3 direct current=prąd stały, alternating current=prąd przemienny, negative=ujemny, positive=dodatni
+polarity=biegunowość, hertz=herc, capacitance=pojemność, inductance=indukcyjność, transformer=transformator
+reactance=reaktancja, impedance=impedancja, rectification=prostowanie (AC na DC)
+U4 flathead screwdriver=śrubokręt płaski, Phillips screwdriver=śrubokręt krzyżakowy, hammer=młotek
+
+hex wrench=klucz imbusowy, torque wrench=klucz dynamometryczny, diagonal cutters=szczypce boczne (obcinaczki)
+needlenose pliers=szczypce wydłużone, hemostat=kleszczyki, magnifier=lupa, wire stripper=ściągacz izolacji
+electrical tape=taśma izolacyjna. U5 clip lead=przewód z krokodylkami, alcohol=alkohol, magnet=magnes
+naphtha=benzyna ekstrakcyjna (czyszczenie), heatsink grease=pasta termoprzewodząca, glue gun=pistolet do kleju
+heat-shrink tubing=rurka termokurczliwa, bench vise=imadło stołowe, super glue=klej błyskawiczny
+cooler spray=spray chłodzący (zamrażacz), stereo microscope=mikroskop stereoskopowy
