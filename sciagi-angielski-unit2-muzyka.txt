@@ -1,0 +1,20 @@
+amplifier=wzmacniacz, audience=widownia, audition=przesłuchanie, boo=buczeć, cheer=wiwatować, cello=wiolonczela
+compose=komponować, conductor=dyrygent, flute=flet, inspire=natchnąć, percussion=perkusja, trumpet=trąbka
+rehearsal=próba, repertoire=repertuar, rhythmical=rytmiczny, songwriter=autor piosenek, read music=czytać nuty
+sound engineer=inżynier dźwięku, sound system=nagłośnienie, soundtrack=ścieżka dźwiękowa, theme music=motyw muz.
+noise-cancelling=redukujący hałas, turn the volume down=ściszyć, up=podgłośnić, stream=streamować, mike=mikrofon
+busker=artysta uliczny, catchy melody=chwytliwa melodia, contemporary=współczesny, cover version=przeróbka
+
+entertain=zabawiać, lead singer=główny wokalista, live album=album koncertowy, live performance=występ na żywo
+on tour=w trasie, open-air festival=festiwal plenerowy, release=wydać na rynek, sell out=wyprzedać
+sing along=śpiewać razem, song lyrics=tekst piosenki, support band=zespół przed gwiazdą
+choir=chór, mentor=być mentorem, music producer=producent muz., alert=czujny, attend=uczęszczać, tune=melodia
+distract=rozpraszać, concentrate=koncentrować się, efficiently=wydajnie, lifelong learning=nauka całe życie
+resolve=postanowienie, revise=powtarzać (do egz.), stimulate=stymulować, strengthen=wzmacniać, solve=rozwiązać
+
+embarrassed=zawstydzony, embarrassment=wstyd, jealous=zazdrosny, jealousy=zazdrość, lonely=samotny
+loneliness=samotność, content=zadowolony, contentment=zadowolenie, calmness=spokój, boredom=nuda, anger=gniew
+sympathetic=współczujący (NIE sympatyczny), sympathy=współczucie, kindness=życzliwość, joyful=radosny
+satisfaction=satysfakcja, satisfied=zadowolony, scared=wystraszony, fear=strach, weightless=w stanie nieważkości
+pessimistic=pesymistyczny, surprised=zaskoczony, balance=równowaga, handstand=stanie na rękach
+earworm=melodia wpadająca w ucho, mazurka=mazurek, knowledge=wiedza, memory=pamięć, process=przetwarzać
