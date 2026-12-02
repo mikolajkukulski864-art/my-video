@@ -1,9 +1,9 @@
-GRUPA I. Węgiel kamienny: GZW Wyżyna Śląska (Katowice, Rybnik), LZW Wyżyna Lubelska (Bogdanka k. Łęcznej)
-Miedź: LGOM Legnicko-Głogowski Okręg Miedziowy, Lubin, Polkowice, Głogów, Legnica, Nizina Śląska, KGHM
+GRUPA I. Węgiel kamienny: GZW Wyżyna Śląska (Katowice), Bogdanka (Lubelskie). Miedź: LGOM Lubin, Głogów
 Zlodowacenia: południowopolskie (Sanu, najdalej), środkowopolskie (Odry), północnopolskie (Wisły, najmłodsze)
 1 Platforma wschodnioeuropejska: NE Polska (Mazury, Podlasie, Lubelszczyzna). Granica linia T-T
 2 Obszar fałdowań paleozoicznych: środek, zachód, SW (Sudety, Świętokrzyskie). 3 Alpejskich: południe, Karpaty
-Pobrzeża: Szczecińskie, Koszalińskie, Gdańskie. Niziny: Śląska, Mazowiecka. Kotliny: Oświęcimska, Sandomierska
+Pobrzeża: 1 Gdańskie, 2 Koszalińskie, 3 Szczecińskie. Kotliny: 17 Oświęcimska, 18 Sandomierska
+Niziny: 7 Południowowielkopolska, 8 Śląska, 9 Mazowiecka, 10 Północnopodlaska, 11 Polesie Lubelskie
 
 GRUPA II. Kaledońskie: Góry Świętokrzyskie. Hercyńskie: Sudety. Alpejskie: Karpaty (Tatry)
 Węgiel brunatny: Bełchatów, Turów k. Bogatyni, Konin. Sól: Kłodawa, Inowrocław (Kujawy), Wieliczka, Bochnia
