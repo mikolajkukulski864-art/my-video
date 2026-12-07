@@ -1,0 +1,13 @@
+HDD budowa: 1 talerz, 2 silnik talerzy, 3 ramię głowicy, 4 pozycjoner ramienia głowicy, 5 głowica magn. z-o
+6 obudowa, 7 filtr zanieczyszczeń, 8 zintegrowany kontroler dysku, 9 gniazdo zasilania, 10 gniazdo interfejsu
+HDD parametry: 1 pojemność 1-5 TB, 2 format 3,5 i 2,5 cala, 3 transfer ponad 150 MB-s, 4 czas dostępu ponad 5 ms
+5 prędkość obrotowa 5400 i 7200 rpm, 6 MTBF ponad 1 000 000 h, 7 pobór mocy 5-15 W, 8 poziom hałasu ponad 25 dB
+9 interfejs SATA (SATA 3), SAS. HDD: zapis magnetyczny, części ruchome, wolniejszy, tańszy, wrażliwy na wstrząsy
+SSD: pamięć masowa, nieulotna, o dostępie swobodnym. Budowa SSD: pamięć Flash, kontroler, obudowa
+
+Komórki Flash: SLC (single) 1 bit, 2 stany: 0, 1. MLC (multi) 2 bity, 4 stany: 00, 01, 10, 11
+TLC (triple) 3 bity, 8 stanów: 000-111. QLC (quad) 4 bity, 16 stanów. V-NAND (vertical) komórki w pionie, 3D
+Im więcej bitów w komórce, tym większa pojemność i niższa cena, ale wolniej i mniejsza trwałość. SLC najlepszy
+SSD parametry: pojemność 128 GB-4 TB, format 2,5 cala, M.2, mSATA, interfejs SATA 3 lub PCIe (NVMe)
+transfer SATA do ok. 550 MB-s, NVMe 3500-7000 MB-s, czas dostępu ok. 0,1 ms, MTBF 1,5-2 mln h, TBW trwałość
+pobór mocy 2-5 W, hałas 0 dB (brak ruchomych części), odporny na wstrząsy, szybszy i droższy niż HDD
