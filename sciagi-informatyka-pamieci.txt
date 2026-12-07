@@ -5,16 +5,9 @@ SRAM: statyczna, przerzutnik bistabilny, nie wymaga odświeżania, szybka, droga
 EPROM: zapis w programatorze, kasowanie promieniami UV przez okienko. EEPROM: kasowanie prądem, w układzie (ISP)
 EEPROM: 10 tys. do 1 mln zapisów, odczyt bez limitu. Flash: ulepszony EEPROM, szybszy, pendrive, karty, SSD
 
-ATmega32: pamięci dzielimy na 2 grupy wg przechowywanych informacji: pamięć programu i pamięć danych
-Pamięć programu: Flash 32 KB, nieulotna, przechowuje program (rozkazy), programowana w systemie
-Flash zorganizowana jako 16K x 16, bo instrukcje mikrokontrolera są 16- lub 32-bitowe
-Pamięć danych: SRAM 2 KB, ulotna, przechowuje dane i zmienne w czasie pracy programu
-Pamięć danych: EEPROM 1 KB (1024 bajty), nieulotna, pamięta ustawienia i konfigurację po wyłączeniu zasilania
-Zapamiętaj 32-2-1: Flash 32 KB program, SRAM 2 KB dane ulotne, EEPROM 1 KB dane stałe. Procesor 8-bit RISC
-
-Pamięć danych SRAM: 32 rejestry robocze $000-$01F, 64 rejestry we-wy $020-$05F, dane ogólne $060-$85F
-Dane ogólne od $060, bo adresy $000-$05F zajmują 32 rejestry robocze (R0-R31) i 64 rejestry we-wy (96 komórek)
-Rejestry we-wy w pamięci $20-$5F, ale adresuje się je $00-$3F, bo dostęp rozkazami IN i OUT (różnica $20)
-X = R26-R27, Y = R28-R29, Z = R30-R31. Mapa pamięci: graficzny podział pamięci na obszary wg funkcji
-RISC: mało prostych rozkazów, mało trybów adresowania, dużo rejestrów, pamięć tylko load i store, prosty dekoder
-CISC: setki złożonych rozkazów (kilkanaście cykli), dużo trybów adresowania, działa na pamięci, trudny dekoder
+ATmega32: 2 grupy pamięci: pamięć programu (Flash) i pamięć danych (SRAM, EEPROM). Procesor 8-bit RISC
+Flash 32 KB: pamięć programu, nieulotna, przechowuje program, 16K x 16, bo instrukcje 16 lub 32 bity
+SRAM 2 KB: pamięć danych, ulotna, przechowuje dane i zmienne w czasie pracy programu
+EEPROM 1 KB (1024 B): pamięć danych, nieulotna, pamięta ustawienia i konfigurację po wyłączeniu zasilania
+Pamięć danych: 32 rejestry robocze $000-$01F, 64 rejestry we-wy $020-$05F, dane ogólne $060-$85F
+Dane od $060, bo $000-$05F zajmują 32 rejestry robocze i 64 rejestry we-wy (razem 96, czyli $60 komórek)
