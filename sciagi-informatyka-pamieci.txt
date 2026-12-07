@@ -1,0 +1,20 @@
+RWM: zapis i odczyt w czasie pracy, ulotna (traci dane po wyłączeniu zasilania), potocznie nazywana RAM
+ROM: w czasie pracy tylko odczyt, nieulotna (nie traci danych po wyłączeniu zasilania), pamięć nieulotna
+DRAM: dynamiczna, kondensator w tranzystorach MOS, wymaga odświeżania, wolniejsza, tania, duże pojemności
+SRAM: statyczna, przerzutnik bistabilny, nie wymaga odświeżania, szybka, droga, małe pojemności, pamięć cache
+EPROM: zapis w programatorze, kasowanie promieniami UV przez okienko. EEPROM: kasowanie prądem, w układzie (ISP)
+EEPROM: 10 tys. do 1 mln zapisów, odczyt bez limitu. Flash: ulepszony EEPROM, szybszy, pendrive, karty, SSD
+
+ATmega32 ma 2 rodzaje pamięci: pamięć programu i pamięć danych. Procesor 8-bit RISC, 131 instrukcji, 32 rejestry
+Flash 32 KB: pamięć programu, nieulotna, 16K x 16, bo instrukcje 16 lub 32 bity, programowana w systemie
+SRAM 2 KB: pamięć danych, ulotna, przechowuje dane i zmienne programu w czasie pracy, tu też rejestry i stos
+EEPROM 1 KB (1024 bajty): pamięć danych nieulotna, pamięta ustawienia i konfigurację po wyłączeniu zasilania
+Pamięć danych: 32 rejestry robocze $000-$01F, 64 rejestry we-wy $020-$05F, SRAM ogólnego przezn. $060-$85F
+Dane od $060, bo adresy $000-$05F zajmują wcześniej 32 rejestry robocze (R0-R31) i 64 rejestry we-wy (razem 96)
+
+Rejestry we-wy leżą w pamięci $20-$5F, ale adresuje się je $00-$3F, bo dostęp rozkazami IN i OUT (różnica $20)
+X = R26-R27, Y = R28-R29, Z = R30-R31 (rejestry wskaźnikowe). PORTx wyjście, DDRx kierunek, PINx odczyt portu
+Mapa pamięci: graficzne przedstawienie podziału pamięci na obszary wg funkcji. SREG rejestr stanu, SPL SPH stos
+RISC: mało prostych rozkazów, mało trybów adresowania, dużo rejestrów, pamięć tylko load i store, prosty dekoder
+CISC: setki złożonych rozkazów (kilkanaście cykli), dużo trybów adresowania, działa na pamięci, trudny dekoder
+Czas dostępu: od adresu na magistrali adresowej do zawartości na magistrali danych. RAM czas stały, SAM zależny
