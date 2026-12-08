@@ -5,9 +5,9 @@ SRAM: statyczna, przerzutnik bistabilny, nie wymaga odświeżania, szybka, droga
 EPROM: zapis w programatorze, kasowanie promieniami UV przez okienko. EEPROM: kasowanie prądem, w układzie (ISP)
 EEPROM: 10 tys. do 1 mln zapisów, odczyt bez limitu. Flash: ulepszony EEPROM, szybszy, pendrive, karty, SSD
 
-ATmega32: 2 grupy pamięci: pamięć programu (Flash) i pamięć danych (SRAM, EEPROM). Procesor 8-bit RISC
-Flash 32 KB: pamięć programu, nieulotna, przechowuje program, 16K x 16, bo instrukcje 16 lub 32 bity
-SRAM 2 KB: pamięć danych, ulotna, przechowuje dane i zmienne w czasie pracy programu
-EEPROM 1 KB (1024 B): pamięć danych, nieulotna, pamięta ustawienia i konfigurację po wyłączeniu zasilania
-Pamięć danych: 32 rejestry robocze $000-$01F, 64 rejestry we-wy $020-$05F, dane ogólne $060-$85F
-Dane od $060, bo $000-$05F zajmują 32 rejestry robocze i 64 rejestry we-wy (razem 96, czyli $60 komórek)
+ATmega32: pamięć programu Flash 32 KB (program, nieulotna, 16K x 16) oraz pamięć danych: SRAM i EEPROM
+SRAM 2 KB: dane i zmienne w czasie pracy, ulotna. EEPROM 1 KB: ustawienia po wyłączeniu zasilania, nieulotna
+Rysunek: R0-R31 $000-$01F, 64 rejestry we-wy $020-$05F, pamięć danych ogólnego przeznaczenia $060-$85F
+Dane od $060, bo $000-$05F zajmują 32 rejestry robocze i 64 rejestry we-wy (32+64=96 komórek, czyli $60)
+A0-A12 to 13 linii adresowych, każda linia to 1 bit adresu (0 lub 1), więc adresów jest 2 do potęgi 13
+2 do potęgi 13 = 8192 komórki (8 K), adresy od 0 do 8191 ($0000-$1FFF). Ogólnie: n linii daje 2 do n komórek
